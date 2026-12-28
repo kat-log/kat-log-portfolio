@@ -33,6 +33,9 @@ export const metadata: Metadata = {
       'Web開発を学んでいます。これまでの制作物をまとめていますのでご覧ください。',
     images: ['/api/og?type=about&title=About - Kat Log&description=Web開発を学んでいます。これまでの制作物をまとめていますのでご覧ください。'],
   },
+  alternates: {
+    canonical: '/about',
+  },
 }
 
 export default function AboutPage() {
